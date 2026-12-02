@@ -1,53 +1,53 @@
-comment: 어제보다 원화가 강세예요. 환전하기엔 오늘이 좀 더 유리할 수 있어요.
-date: '2026-12-01'
+comment: 환전 전 확인해보세요.
+date: '2026-12-02'
 fx:
   AUD:
-    change: -9.35
-    change_pct: -1.05
-    direction: down
-    value: 877.96
+    change: 2.32
+    change_pct: 0.26
+    direction: up
+    value: 880.28
   CAD:
-    change: -6.11
-    change_pct: -0.65
+    change: -0.87
+    change_pct: -0.09
     direction: down
-    value: 931.1
+    value: 930.23
   CNY:
-    change: -1.05
-    change_pct: -0.52
+    change: -1.63
+    change_pct: -0.81
     direction: down
-    value: 200.36
+    value: 198.73
   EUR:
-    change: -12.67
-    change_pct: -0.87
+    change: -2.09
+    change_pct: -0.14
     direction: down
-    value: 1447.18
+    value: 1445.09
   GBP:
-    change: -15.15
-    change_pct: -0.87
+    change: -3.0
+    change_pct: -0.17
     direction: down
-    value: 1733.1
+    value: 1730.1
   HKD:
-    change: -0.89
-    change_pct: -0.52
+    change: -0.26
+    change_pct: -0.15
     direction: down
-    value: 169.64
+    value: 169.38
   JPY:
-    change: -4.55
-    change_pct: -0.54
+    change: -2.67
+    change_pct: -0.32
     direction: down
-    value: 832.33
+    value: 829.66
   SGD:
-    change: -5.32
-    change_pct: -0.51
+    change: -1.06
+    change_pct: -0.1
     direction: down
-    value: 1028.81
+    value: 1027.75
   USD:
-    change: -7.09
-    change_pct: -0.53
-    direction: down
+    change: 0.0
+    change_pct: 0.0
+    direction: flat
     value: 1328.02
 weather:
-  today_max: 12.1
-  today_min: 3.1
-  tomorrow_max: 10.5
-  tomorrow_min: 2.0
+  today_max: 10.0
+  today_min: 2.7
+  tomorrow_max: 8.4
+  tomorrow_min: 0.5
