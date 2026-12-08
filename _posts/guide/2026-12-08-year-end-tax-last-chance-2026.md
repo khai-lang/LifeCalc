@@ -232,7 +232,7 @@ data-full-width-responsive="true"></ins>
 </div>
 <div class="yem-more">
 <strong>이어서 읽기</strong>
-<a href="/salary/withholding/">연금저축 중도해지 시 세금 얼마?<em>기타소득세 16.5% 피하는 법</em></a>
+<a href="/guide/pension-savings-early-withdrawal-tax-2026/">연금저축 중도해지 시 세금 얼마?<em>기타소득세 16.5% 피하는 법</em></a>
 <a href="/guide/salary-net-pay-2026/">연봉별 실수령액 가이드<em>세금·4대보험 공제 후 월급 정리</em></a>
 </div>
 <!-- 계산기 광고 -->
