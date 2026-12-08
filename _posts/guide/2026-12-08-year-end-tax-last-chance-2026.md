@@ -116,7 +116,18 @@ data-full-width-responsive="true"></ins>
 <div class="yem-links"><a class="yem-go alt" href="https://ilovegohyang.go.kr/" target="_blank" rel="noopener">고향사랑e음 바로가기</a></div>
 <div class="yem-warn"><strong>알아둘 점</strong> 개인당 연 한도는 2,000만원이고, 고향사랑기부금은 한도를 넘겨도 다음 해로 이월되지 않습니다. 특정 지자체·답례품·카드사 이벤트는 기간이 바뀌므로 이 글에서는 추천하지 않습니다.</div>
 </div>
-<div class="yem-ad"><!-- AdSense 삽입 위치 (slot 7492664289) --></div>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758454239921831"
+     crossorigin="anonymous"></script>
+<!-- 계산기 광고 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3758454239921831"
+     data-ad-slot="7492664289"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
 <div class="yem-card">
 <h2>3. 기부금 총정리 — 종교단체와 그 밖의 단체</h2>
 <p>기부금은 종류마다 공제율과 한도가 다릅니다. 공제율은 소득세 기준이고 지방소득세 10%가 따로 줄어 체감은 약 16.5%(15%의 경우)입니다.</p>
@@ -180,7 +191,18 @@ data-full-width-responsive="true"></ins>
 </ul>
 <a class="yem-mini" href="/salary/net-pay/">연봉별 실수령액 계산하기 →</a>
 </div>
-<div class="yem-ad"><!-- AdSense 삽입 위치 (slot 7492664289) --></div>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758454239921831"
+     crossorigin="anonymous"></script>
+<!-- 계산기 광고 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3758454239921831"
+     data-ad-slot="7492664289"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
 <div class="yem-card yem-warm">
 <h2>6. 주거·가족·기타 — 잊기 쉬운 공제</h2>
 <div class="yem-scroll"><table class="yem-table"><thead><tr><th>항목</th><th>핵심 기준</th><th>12월에 할 일</th></tr></thead><tbody>
@@ -210,7 +232,7 @@ data-full-width-responsive="true"></ins>
 </div>
 <div class="yem-more">
 <strong>이어서 읽기</strong>
-<a href="/salary/withholding/">원천징수 계산기<em>월급·3.3%에서 빠지는 세금 확인</em></a>
+<a href="/salary/withholding/">연금저축 중도해지 시 세금 얼마?<em>기타소득세 16.5% 피하는 법</em></a>
 <a href="/guide/salary-net-pay-2026/">연봉별 실수령액 가이드<em>세금·4대보험 공제 후 월급 정리</em></a>
 </div>
 <!-- 계산기 광고 -->
