@@ -1,53 +1,53 @@
 comment: 환전 전 확인해보세요.
-date: '2026-12-14'
+date: '2026-12-15'
 fx:
   AUD:
-    change: 0.0
-    change_pct: 0.0
-    direction: flat
-    value: 865.05
+    change: -8.15
+    change_pct: -0.94
+    direction: down
+    value: 856.9
   CAD:
-    change: -0.85
-    change_pct: -0.09
+    change: -3.39
+    change_pct: -0.37
     direction: down
-    value: 922.51
+    value: 919.12
   CNY:
-    change: 0.0
-    change_pct: 0.0
-    direction: flat
-    value: 198.97
+    change: -1.07
+    change_pct: -0.54
+    direction: down
+    value: 197.9
   EUR:
-    change: -2.04
-    change_pct: -0.14
+    change: -4.09
+    change_pct: -0.29
     direction: down
-    value: 1430.62
+    value: 1426.53
   GBP:
-    change: 0.0
-    change_pct: 0.0
-    direction: flat
-    value: 1715.27
-  HKD:
-    change: 0.09
-    change_pct: 0.05
-    direction: up
-    value: 169.29
-  JPY:
-    change: -0.02
-    change_pct: -0.0
+    change: -11.69
+    change_pct: -0.68
     direction: down
-    value: 821.87
+    value: 1703.58
+  HKD:
+    change: -0.17
+    change_pct: -0.1
+    direction: down
+    value: 169.12
+  JPY:
+    change: -2.88
+    change_pct: -0.35
+    direction: down
+    value: 818.99
   SGD:
-    change: 0.0
-    change_pct: 0.0
-    direction: flat
-    value: 1022.49
+    change: -2.08
+    change_pct: -0.2
+    direction: down
+    value: 1020.41
   USD:
     change: 0.0
     change_pct: 0.0
     direction: flat
     value: 1324.5
 weather:
-  today_max: 7.2
-  today_min: 3.0
-  tomorrow_max: 6.2
-  tomorrow_min: 2.5
+  today_max: 5.7
+  today_min: 3.8
+  tomorrow_max: 5.7
+  tomorrow_min: 2.7
