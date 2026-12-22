@@ -103,8 +103,18 @@ data-full-width-responsive="true"></ins>
 <h2>2. 고향사랑기부금 — 10만원이면 13만원 혜택</h2>
 <p>거주지(주민등록 주소지)가 아닌 지자체에 기부하면 세액공제와 답례품을 받는 제도입니다. 2026년 기부분부터 <b>10만원 초과 20만원 이하 구간에 44%</b> 공제가 새로 생겼습니다.</p>
 <div class="yem-formula">공제액 = 10만원 + (10~20만원 구간 × 44%) + (20만원 초과분 × 16.5%)</div>
-<div class="yem-scroll"><table class="yem-table"><thead><tr><th>기부액</th><th>세액공제(지방세 포함)</th><th>답례품 한도(30%)</th><th>공제 + 답례품</th></tr></thead><tbody><tr><td>10만원</td><td><strong>10만원</strong></td><td>3만원</td><td>13만원</td></tr><tr><td>20만원</td><td><strong>14.4만원</strong></td><td>6만원</td><td>20.4만원</td></tr><tr><td>30만원</td><td><strong>16.05만원</strong></td><td>9만원</td><td>25.05만원</td></tr><tr><td>50만원</td><td><strong>19.35만원</strong></td><td>15만원</td><td>34.35만원</td></tr><tr><td>100만원</td><td><strong>27.6만원</strong></td><td>30만원</td><td>57.6만원</td></tr></tbody></table></div>
+<div class="yem-scroll"><table class="yem-table"><thead><tr><th>기부액</th><th>세액공제(지방세 포함)</th><th>답례품 한도(30%)</th><th>공제 + 답례품</th></tr></thead><tbody>
+<tr><td>10만원</td><td><strong>10만원</strong></td><td>3만원</td><td>13만원</td></tr>
+<tr><td>20만원</td><td><strong>14.4만원</strong></td><td>6만원</td><td>20.4만원</td></tr>
+<tr><td>30만원</td><td><strong>16.05만원</strong></td><td>9만원</td><td>25.05만원</td></tr>
+<tr><td>50만원</td><td><strong>19.35만원</strong></td><td>15만원</td><td>34.35만원</td></tr>
+<tr><td>100만원</td><td><strong>27.6만원</strong></td><td>30만원</td><td>57.6만원</td></tr>
+</tbody></table></div>
 <p style="font-size:.85rem;color:#5b6470">지방소득세를 포함해 공식대로 계산한 값입니다. 실제 환급은 결정세액 범위 안에서만 가능합니다. 답례품은 기부액의 30% 이내에서 선택합니다.</p>
+<h3>고향사랑기부 10만원 vs 20만원, 어느 쪽이 좋을까?</h3>
+<p>20만원을 기부하면 세액공제는 <strong>14만 4천원</strong>(10만원 + 초과분 10만원 × 44%)입니다. 10만원만 낼 때보다 공제는 4만 4천원, 답례품 한도는 3만원 늘어납니다. 답례품이 필요 없다면 더 낸 10만원 중 5만 6천원은 순부담입니다.</p>
+<p>15만원을 기부하면 세액공제는 12만 2천원, 답례품 한도는 4만 5천원입니다.</p>
+<p>주소지가 속한 <b>광역·기초 지자체에는 모두 기부할 수 없습니다.</b> 예를 들어 안산시 주민은 안산시와 경기도를 제외하고 골라야 합니다.</p>
 <h3>기부 순서</h3>
 <ol class="yem-steps">
 <li>고향사랑e음에 접속해 본인인증으로 가입합니다. (일부 은행 앱 등 다른 창구도 있으니 이용 가능 여부는 각 서비스에서 확인)</li>
@@ -117,16 +127,16 @@ data-full-width-responsive="true"></ins>
 <div class="yem-warn"><strong>알아둘 점</strong> 개인당 연 한도는 2,000만원이고, 고향사랑기부금은 한도를 넘겨도 다음 해로 이월되지 않습니다. 특정 지자체·답례품·카드사 이벤트는 기간이 바뀌므로 이 글에서는 추천하지 않습니다.</div>
 </div>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758454239921831"
-     crossorigin="anonymous"></script>
+crossorigin="anonymous"></script>
 <!-- 계산기 광고 -->
 <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-3758454239921831"
-     data-ad-slot="7492664289"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
+style="display:block"
+data-ad-client="ca-pub-3758454239921831"
+data-ad-slot="7492664289"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
 <script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
+(adsbygoogle = window.adsbygoogle || []).push({});
 </script>
 <div class="yem-card">
 <h2>3. 기부금 총정리 — 종교단체와 그 밖의 단체</h2>
@@ -164,7 +174,7 @@ data-full-width-responsive="true"></ins>
 <p>의료비는 총급여의 <b>3%를 넘는 부분</b>에 대해 15%(난임 30%·미숙아 20%)를 공제합니다. 본인·65세 이상·장애인 등은 한도가 없고, 그 밖의 가족은 연 700만원까지입니다.</p>
 <div class="yem-scroll"><table class="yem-table"><thead><tr><th>항목</th><th>기준·한도</th><th>이것만 확인</th></tr></thead><tbody>
 <tr><td><strong>안경·콘택트렌즈</strong></td><td>시력교정용, 기본공제대상자 1인당 연 50만원</td><td>영수증에 시력교정용 표기, 상호·사업자번호 확인</td></tr>
-<tr><td><strong>산후조리원</strong></td><td>출산 1회당 200만원</td><td>소득 요건은 보도가 엇갈림 → 국세청 안내 확인</td></tr>
+<tr><td><strong>산후조리원</strong></td><td>출산 1회당 200만원</td><td>소득 요건 등은 국세청 안내 확인</td></tr>
 <tr><td>보청기·휠체어 등 보장구</td><td>의료비에 포함</td><td>간소화에 안 잡히면 영수증 제출</td></tr>
 <tr><td>임플란트·치아교정</td><td>치료 목적이면 의료비</td><td>미용 목적은 제외</td></tr>
 <tr><td>한방 진료</td><td>질병 치료 목적이면 의료비</td><td>예방·미용 목적은 제외</td></tr>
@@ -192,21 +202,21 @@ data-full-width-responsive="true"></ins>
 <a class="yem-mini" href="/salary/net-pay/">연봉별 실수령액 계산하기 →</a>
 </div>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758454239921831"
-     crossorigin="anonymous"></script>
+crossorigin="anonymous"></script>
 <!-- 계산기 광고 -->
 <ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-3758454239921831"
-     data-ad-slot="7492664289"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
+style="display:block"
+data-ad-client="ca-pub-3758454239921831"
+data-ad-slot="7492664289"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
 <script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
+(adsbygoogle = window.adsbygoogle || []).push({});
 </script>
 <div class="yem-card yem-warm">
 <h2>6. 주거·가족·기타 — 잊기 쉬운 공제</h2>
 <div class="yem-scroll"><table class="yem-table"><thead><tr><th>항목</th><th>핵심 기준</th><th>12월에 할 일</th></tr></thead><tbody>
-<tr><td>주택청약종합저축</td><td>총급여 7천만원 이하, 납입액의 40%, 연 300만원 한도</td><td>연 납입액이 300만원(월 25만원)에 맞는지 확인</td></tr>
+<tr><td>주택청약종합저축</td><td>무주택 세대주·배우자, 총급여 7천만원 이하, 납입액의 40%, 연 300만원 한도</td><td>연 납입액이 300만원(월 25만원)에 맞는지 확인</td></tr>
 <tr><td>월세 세액공제</td><td>총급여 8천만원 이하, 한도 연 1,000만원, 공제율 17%/15%</td><td>임대차계약서·이체 내역 보관, 회사 제출 서류 확인</td></tr>
 <tr><td>전세대출 원리금 상환</td><td>상환액의 40%, 한도 400만원</td><td>대출기관 직접 송금도 대상으로 완화됨 → 요건 확인</td></tr>
 <tr><td>장기주택저당차입금 이자</td><td>상환기간 15년 이상 연 1,000만원, 30년 이상 1,500만원 한도</td><td>무주택 세대주 등 요건 확인</td></tr>
